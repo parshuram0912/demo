@@ -1,0 +1,31 @@
+/* Welcome background with overlay */
+.welcome-hero {
+  background: url('/assets/empimg.png') center/cover no-repeat;
+
+
+  position: relative;
+  height: 85vh;
+  
+  padding: 40px;
+}
+
+.welcome-hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* dark overlay */
+  z-index: 0;
+}
+
+.welcome-hero .content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Logo styling */
+.navbar-brand img {
+  border-radius: 6px;
+  object-fit: cover;
+}

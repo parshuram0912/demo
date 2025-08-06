@@ -1,0 +1,27 @@
+.update-wrapper {
+  background-color: #f8f9fa;
+  padding: 40px 0;
+}
+
+.update-card {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: none;
+}
+
+.update-card .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+  border-color: #198754;
+}
+
+.btn-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.btn-success:hover {
+  background-color: #157347;
+  border-color: #146c43;
+}

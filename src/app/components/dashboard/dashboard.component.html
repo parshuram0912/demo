@@ -1,0 +1,86 @@
+<div class="employee-dashboard">
+  <!-- Header -->
+  <div class="dashboard-header">
+    <div class="container-fluid">
+      <h1 class="text-center text-white mb-0 py-4">Employee Management Dashboard</h1>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10">
+        <div class="welcome-card">
+          <div class="card-body p-5">
+            <h2 class="welcome-title mb-4">Welcome to the Employee Management System</h2>
+            
+            <p class="welcome-description mb-4">
+              This application allows you to manage employee records efficiently. You can add, update, view, and 
+              delete employee information. Use the navigation menu to access different features such as 
+              employee registration, login, and dashboard overview.
+            </p>
+
+            <div class="features-list">
+              <div class="feature-item d-flex align-items-center mb-3">
+                <i class="fas fa-check-circle feature-icon me-3"></i>
+                <span>Add new employees</span>
+              </div>
+              
+              <div class="feature-item d-flex align-items-center mb-3">
+                <i class="fas fa-check-circle feature-icon me-3"></i>
+                <span>Update employee details</span>
+              </div>
+              
+              <div class="feature-item d-flex align-items-center mb-3">
+                <i class="fas fa-check-circle feature-icon me-3"></i>
+                <span>View all employees</span>
+              </div>
+              
+              <div class="feature-item d-flex align-items-center mb-3">
+                <i class="fas fa-check-circle feature-icon me-3"></i>
+                <span>Delete employee records</span>
+              </div>
+            </div>
+
+            <p class="stay-organized mt-4 mb-0">
+              Stay organized and keep your employee data up to date!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <table class="table" >
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>EMAIL</th>
+            <th>PASSWORD</th>
+            <th>Action</th>
+
+
+
+
+        </tr>
+    </thead>
+    <tbody *ngFor="let emp of employees" >
+        <tr>
+            
+            <td>{{emp.id}}</td>
+            <td>{{emp.name|uppercase}}</td>
+            <td>{{emp.email}}</td>
+            <td>{{emp.password |maskPasswords}}</td>
+            <td>
+              <button class="btn btn-danger btn-sm" (click)="delemployee(emp.id)">
+  <i class="bi bi-trash"></i> Delete
+</button>
+<a class="btn btn-primary btn-sm" routerLink='/update_emp'>
+  <i class="bi bi-eye"></i> Update
+</a>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+</div>

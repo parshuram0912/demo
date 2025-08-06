@@ -1,0 +1,7 @@
+.footer {
+  font-size: 14px;
+  background: linear-gradient(to right, #6d89a5, #0577c9); /* Soft gradient */
+}
+.footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,13 @@
+.login-container {
+  height: 80vh;
+  background: linear-gradient(to bottom right, #065050, #6e2a47);
+  padding: 40px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  padding: 30px;
+  background-color: rgba(22, 139, 152, 0.95);
+}
